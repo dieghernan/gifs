@@ -225,7 +225,7 @@ main <- ggplot(ccaa) +
     caption = paste0(
       "©",
       year(Sys.Date()),
-      " Diego HH https://dieghernan.github.io.",
+      " dieghernan https://dieghernan.github.io.",
       " Las hectáreas se refieren únicamente a hectáreas forestales",
       " afectadas.\nDatos: Estadísticas de Incendios Forestales, MITECO.",
       " EGIF, informes y avances. Ubicación EGIF o referencia municipal."
