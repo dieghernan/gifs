@@ -255,7 +255,7 @@ conservar una copia de trabajo de la fuente utilizada.
 
 ## Atribución y reutilización
 
-Origen de los datos: MITECO. Recopilación y adaptación: Diego HH.
+Origen de los datos: MITECO. Recopilación y adaptación: dieghernan.
 La reutilización debe respetar el
 [aviso legal del MITECO](https://www.miteco.gob.es/es/atencion-al-ciudadano/aviso-legal.html).
 La licencia MIT del repositorio corresponde al código y la documentación;

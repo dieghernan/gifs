@@ -53,7 +53,7 @@ Los ZIP originales, descargados el 03/11/2026, se conservan con sus huellas
 SHA-256. Los informes y avances de la base anterior se mantienen como
 fuentes de respaldo identificadas por registro.
 
-Origen de los datos: MITECO. Recopilación y adaptación: Diego HH. Los datos
+Origen de los datos: MITECO. Recopilación y adaptación: dieghernan. Los datos
 se reutilizan conforme al [aviso legal del MITECO](https://www.miteco.gob.es/es/atencion-al-ciudadano/aviso-legal.html).
 La licencia MIT corresponde al código y la documentación. El proyecto es
 independiente y no implica respaldo del Ministerio. La cartografía municipal
