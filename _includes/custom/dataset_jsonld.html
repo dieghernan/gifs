@@ -1,3 +1,6 @@
 <script type="application/ld+json">
 {% include custom/structured_data/dataset.html %}
 </script>
+<script type="application/ld+json">
+{{ site.data.catalog.creator | jsonify | replace: '<', '\u003c' }}
+</script>

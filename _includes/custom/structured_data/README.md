@@ -9,9 +9,10 @@ from the temporal coverage of the fire records. The parts dataset records its
 first publication in version 2.0.0. That release is archived in Zenodo and
 the concept DOI identifies all versions.
 
-As in codigospostales and celestial_data, the public page embeds the generated
-collection metadata instead of constructing a second independent JSON-LD object.
-Chulapa continues to generate its own page and author metadata.
+The public page embeds the generated collection metadata instead of constructing
+a second independent JSON-LD object. chulapa2 generates the page and publisher
+graph; this site also emits the creator's stable `#author` Person entity so the
+catalog's creator reference resolves.
 
 `CITATION.cff` is the source for the version DOI, release date and citation.
 Run `ruby scripts/citation.rb` to generate the citation sections in README and

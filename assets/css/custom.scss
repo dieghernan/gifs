@@ -31,3 +31,9 @@
   vertical-align: -0.125em;
   background: url("../favicons/favicon.svg") center / contain no-repeat;
 }
+
+:root:where([data-bs-theme="dark"]) {
+  blockquote {
+    background-color: transparent;
+  }
+}

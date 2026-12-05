@@ -1,26 +1,28 @@
 # Site configuration
-remote_theme: dieghernan/chulapa
+remote_theme: dieghernan/chulapa2
 
 # Site identity and SEO
-locale: es-ES
-og_locale: es_ES
+lang: es-ES
+social_locale: es_ES
 title: GIFs
 subtitle: Grandes incendios forestales en España
-description: Infografía de grandes incendios forestales en España, elaborada con R a partir de datos de MITECO.
+description: Infografía de grandes incendios forestales en España, elaborada con
+  R a partir de datos de MITECO.
 url: https://dieghernan.github.io
 baseurl: "/gifs"
 repository: dieghernan/gifs
 timezone: Europe/Madrid
 
 # Sharing images
-og_image: https://dieghernan.github.io/gifs/assets/social-preview.jpg
-og_image_alt: Grandes incendios forestales en España, 2010–2026. Mapa oscuro con
-  círculos naranjas proporcionales a la superficie forestal quemada.
-og_image_width: 1200
-og_image_height: 630
-og_image_type: image/jpeg
+social_image: https://dieghernan.github.io/gifs/assets/social-preview.jpg
+social_image_alt: Grandes incendios forestales en España, 2010–2026. Mapa oscuro
+  con círculos naranjas proporcionales a la superficie forestal quemada.
+social_image_width: 1200
+social_image_height: 630
+social_image_type: image/jpeg
 
-twitter_site: dhernangomez
+x_handle: dhernangomez
+fa_version: 7
 
 # Author and publisher
 author:
@@ -57,9 +59,11 @@ publisher:
 navbar:
   expand: always
   brand:
-    title: '<span class="brand-flame mr-1" aria-hidden="true"></span> GIFs'
+    title: '<span class="brand-flame me-1" aria-hidden="true"></span> GIFs'
   nav:
-  - title: <i class="fab fa-github mr-1" aria-hidden="true"></i><span class="d-none">GitHub</span><span class="sr-only">GitHub repo of this project</span>
+  - title: <i class="fab fa-github me-1" aria-hidden="true"></i><span
+      class="d-none">GitHub</span><span class="visually-hidden">GitHub repo of
+      this project</span>
     url: https://github.com/dieghernan/gifs
 
 footer:
@@ -78,12 +82,10 @@ footer:
     url: https://rpubs.com/dieghernan
 
 # Appearance
-googlefonts:
+google_fonts:
 - url: https://fonts.googleapis.com/css2?family=Fira+Code&family=Fira+Sans&display=swap
 chulapa-skin:
-  autothemer: true
   skin: deeply
-  highlight: gruvbox.dark
   vars:
     font-family-base: Fira Sans
     headings-font-family: Fira Sans

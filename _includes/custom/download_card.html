@@ -28,7 +28,7 @@
           {% if format == 'GeoJSON' %}{% assign download_id = download_id | append: '-geojson' %}{% endif %}
           {% assign file = dataset.distribution | where: '@id', download_id | first %}
           {% assign size_kb = file.contentSize | remove: ' bytes' | plus: 0 | divided_by: 1000.0 | round: 1 | replace: '.', ',' %}
-          <a class="btn btn-outline-info btn-sm mb-2" href="{{ file.contentUrl }}" download aria-label="Descargar {{ title }} en {{ format }} ({{ size_kb }} kB)">{{ format }} · {{ size_kb }} kB</a>
+          <a class="btn btn-outline theme-info btn-sm mb-2" href="{{ file.contentUrl }}" download aria-label="Descargar {{ title }} en {{ format }} ({{ size_kb }} kB)">{{ format }} · {{ size_kb }} kB</a>
         {% endfor %}
       </div>
     </div>
