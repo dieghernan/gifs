@@ -7,19 +7,19 @@
   xmlns:media="http://search.yahoo.com/mrss/">
   <channel>
     <title>GIFs | Grandes incendios forestales en España</title>
-    <generator>chulapa2</generator>
-    <link>https://dieghernan.github.io/gifs/</link>
+    <generator>(c) Chulapa Jekyll Theme RSS generator</generator>
+    <link>https://dieghernan.github.io/gifs</link>
     <description>Infografía de grandes incendios forestales en España, elaborada con R a partir de datos de MITECO.</description>
     <language>es-ES</language>
     <copyright>(c) 2026, dieghernan</copyright>
-    <lastBuildDate>Fri, 04 Dec 2026 23:45:29 +0100</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 01:03:26 +0100</lastBuildDate>
     <category>blog</category>
     <ttl>60</ttl>
     <atom:link href="https://dieghernan.github.io/gifs/rss.xml" rel="self" type="application/rss+xml" />
     <image>
       <title>GIFs | Grandes incendios forestales en España</title>
       <url>https://dieghernan.github.io/gifs/assets/social-preview.jpg</url>
-      <link>https://dieghernan.github.io/gifs/</link>
+      <link>https://dieghernan.github.io/gifs</link>
       <description>Infografía de grandes incendios forestales en España, elaborada con R a partir de datos de MITECO.</description>
     </image>
     

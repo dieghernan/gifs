@@ -1,0 +1,7 @@
+.fuse-logo {
+  color: inherit;
+  font-weight: bolder;
+  --fa-animation-iteration-count: 1;
+  --fa-animation-duration: 0.5s;
+  --fa-animation-delay: 0.5s;
+}
