@@ -11,8 +11,8 @@ the concept DOI identifies all versions.
 
 The public page embeds the generated collection metadata instead of constructing
 a second independent JSON-LD object. chulapa2 generates the page and publisher
-graph; this site also emits the creator's stable `#author` Person entity so the
-catalog's creator reference resolves.
+graph. The collection embeds the complete creator Person with its stable
+`#author` identifier, so no separate author entity is emitted.
 
 `CITATION.cff` is the source for the version DOI, release date and citation.
 Run `ruby scripts/citation.rb` to generate the citation sections in README and

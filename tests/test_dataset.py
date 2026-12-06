@@ -53,10 +53,10 @@ class DatasetTests(unittest.TestCase):
             {item["@id"].split("#")[1]: item["datePublished"] for item in catalog["hasPart"]},
             {"dataset-parts": "2026-11-03", "dataset-fires": "2025-02-21"},
         )
-        author, = [item for item in schemas if item.get("@id") == catalog["creator"]["@id"]]
-        self.assertEqual(author["name"], "Diego Hernangómez")
-        self.assertEqual(author["name"], catalog["creator"]["name"])
-        self.assertEqual(author["url"], catalog["creator"]["url"])
+        self.assertEqual(catalog["creator"]["@type"], "Person")
+        self.assertEqual(catalog["creator"]["@id"], "https://dieghernan.github.io/gifs/#author")
+        self.assertEqual(catalog["creator"]["name"], "Diego Hernangómez")
+        self.assertEqual(catalog["creator"]["url"], "https://dieghernan.github.io/")
         self.assertEqual(catalog["creator"]["sameAs"], "https://orcid.org/0000-0001-8457-4658")
         self.assertEqual(catalog["license"], "https://www.miteco.gob.es/es/atencion-al-ciudadano/aviso-legal.html")
         snapshot = json.loads((ROOT / "_data/structured_data.json").read_text(encoding="utf-8"))["croissant"]
