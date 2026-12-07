@@ -354,14 +354,14 @@ function render(box, query, results, total = results.length) {
     const heading = item.title_html
       ? localResultTitle(item, ranges.title)
       : resultText(item.title, ranges.title, formats.title);
-    const title = `<a class="chulapa-search-title" href="${escapeHtml(item.url)}">${heading}</a>`;
+    const title = `<a class="chulapa-search-title fw-bold" href="${escapeHtml(item.url)}">${heading}</a>`;
     if (box.dataset.mode !== "page") {
       entry.innerHTML = title + (text ? `<p class="small fg-2 mb-0 mt-1">${text}</p>` : "");
       return entry;
     }
     const excerpt = text ? `<p class="flex-grow-1 small border-start ps-3 mb-0">${text}</p>` : "";
     const image = item.img
-      ? `<img class="chulapa-search-img flex-shrink-0 ms-auto rounded-5 object-fit-cover" src="${escapeHtml(item.img)}" alt="" loading="lazy">`
+      ? `<img class="chulapa-search-img" src="${escapeHtml(item.img)}" alt="" loading="lazy">`
       : "";
     const details = excerpt || image ? `<div class="d-flex gap-5 md:gap-6 align-items-start mt-5">${excerpt}${image}</div>` : "";
     entry.innerHTML = `<article><h2 class="fs-lg mb-2">${title}</h2>${details}</article>`;
