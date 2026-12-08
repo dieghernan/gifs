@@ -62,8 +62,8 @@ navbar:
     title: '<span class="brand-flame me-1" aria-hidden="true"></span> GIFs'
   nav:
   - title: <i class="fab fa-github me-1" aria-hidden="true"></i><span
-      class="d-none">GitHub</span><span class="visually-hidden">GitHub repo of
-      this project</span>
+      class="d-none">GitHub</span><span class="visually-hidden">Repositorio
+      de este proyecto en GitHub</span>
     url: https://github.com/dieghernan/gifs
 
 footer:
