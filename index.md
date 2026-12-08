@@ -2,6 +2,7 @@
 layout: default
 dataset: true
 title: Infografía de grandes incendios forestales
+description: Infografía de grandes incendios forestales en España a partir de datos de MITECO. Elaborada con R.
 social_image: https://dieghernan.github.io/gifs/assets/social-preview.jpg
 social_image_alt: Grandes incendios forestales en España, 2010–2026. Mapa oscuro con
   círculos naranjas proporcionales a la superficie forestal quemada.
@@ -15,7 +16,7 @@ excerpt: |
     Elaborada con R.
 project_links:
     - url: https://github.com/dieghernan/gifs/
-      icon: fab fa-github my-2
+      icon: fab fa-github my-3
       label: GitHub
 ---
 

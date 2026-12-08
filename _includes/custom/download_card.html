@@ -28,13 +28,13 @@
           {% if format == 'GeoJSON' %}{% assign download_id = download_id | append: '-geojson' %}{% endif %}
           {% assign file = dataset.distribution | where: '@id', download_id | first %}
           {% assign size_kb = file.contentSize | remove: ' bytes' | plus: 0 | divided_by: 1000.0 | round: 1 | replace: '.', ',' %}
-          <a class="btn btn-outline theme-info btn-sm mb-2" href="{{ file.contentUrl }}" download aria-label="Descargar {{ title }} en {{ format }} ({{ size_kb }} kB)">{{ format }} · {{ size_kb }} kB</a>
+          <a class="btn btn-outline theme-info btn-sm mb-3" href="{{ file.contentUrl }}" download aria-label="Descargar {{ title }} en {{ format }} ({{ size_kb }} kB)">{{ format }} · {{ size_kb }} kB</a>
         {% endfor %}
       </div>
     </div>
   </section>
   {% endfor %}
-  <p class="mt-3 small">Los GeoJSON conservan la ubicación real de Canarias. Los registros sin coordenadas interpretables tienen geometría nula. La vista de incendios identifica las ubicaciones municipales de respaldo.</p>
+  <p class="mt-5 small">Los GeoJSON conservan la ubicación real de Canarias. Los registros sin coordenadas interpretables tienen geometría nula. La vista de incendios identifica las ubicaciones municipales de respaldo.</p>
   <p class="small">Los dos conjuntos están relacionados: no sumar sus filas ni sus superficies. Las correspondencias pendientes y la cobertura incompleta de EGIF están documentadas.</p>
   <p class="small mb-0">
     Descargas EGIF del 03/11/2026.

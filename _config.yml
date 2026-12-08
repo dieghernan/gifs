@@ -1,154 +1,154 @@
-# Site configuration
+# GIFs configuration, built with chulapa2.
+# Every option is described in the configuration reference:
+# https://dieghernan.github.io/chulapa2/docs/configuration
+
+# =============================================================================
+# 1. Getting started
+# =============================================================================
+
+title               :     GIFs
+description         :     Infografía de grandes incendios forestales en España, elaborada con R a partir de datos de MITECO.
+subtitle            :     Grandes incendios forestales en España
+title_separator     :     # default[·]
+lang                :     es-ES
+
+author:
+  name              :     dieghernan
+  url               :     https://dieghernan.github.io/
+  avatar            :     https://dieghernan.github.io/assets/img/site/avatar.png
+  location          :     Madrid, España
+  x_handle          :     dhernangomez
+  links:
+    - url: https://x.com/dhernangomez
+      icon: fab fa-square-x-twitter
+      label: Twitter/X
+    - url: https://fosstodon.org/@dhernangomez
+      icon: fa-brands fa-mastodon
+      label: Mastodon
+    - url: https://bsky.app/profile/dieghernan.bsky.social
+      icon: fa-brands fa-square-bluesky
+      label: Bluesky
+    - url: https://github.com/dieghernan/
+      icon: fab fa-github
+      label: GitHub
+    - url: https://stackoverflow.com/users/7877917/dieghernan
+      icon: fab fa-stack-overflow
+      label: Stack Overflow
+    - url: https://orcid.org/0000-0001-8457-4658
+      icon: fa-brands fa-orcid
+      label: ORCID
+
+chulapa-skin:
+  skin              :     deeply
+  autothemer        :
+  highlight         :
+  use-dual-mode     :
+  vars:
+    body-font-family:     Fira Sans
+    heading-font-family:  Fira Sans
+    font-mono       :     '"Fira Code", monospace'
+
+# =============================================================================
+# 2. Personalization
+# =============================================================================
+
+navbar:
+  expand            :     always
+  brand:
+    title           :     '<span class="brand-flame me-1" aria-hidden="true"></span> GIFs'
+  nav:
+    - title: <i class="fab fa-github me-1" aria-hidden="true"></i><span
+        class="visually-hidden">Repositorio de este proyecto en GitHub</span>
+      url: https://github.com/dieghernan/gifs
+
+footer:
+  links:
+    - label: Stack Overflow
+      icon: fab fa-stack-overflow
+      url: https://stackoverflow.com/users/7877917/dieghernan
+    - label: GitHub
+      icon: fab fa-github
+      url: https://github.com/dieghernan/
+    - label: Blog
+      icon: fas fa-blog
+      url: https://dieghernan.github.io/
+    - label: RPubs
+      icon: fab fa-r-project
+      url: https://rpubs.com/dieghernan
+
+google_fonts:
+  - url: https://fonts.googleapis.com/css2?family=Fira+Code&family=Fira+Sans&display=swap
+
+# =============================================================================
+# 3. Advanced settings
+# =============================================================================
+
 remote_theme: dieghernan/chulapa2
 
-# Site identity and SEO
-lang: es-ES
-social_locale: es_ES
-title: GIFs
-subtitle: Grandes incendios forestales en España
-description: Infografía de grandes incendios forestales en España, elaborada con
-  R a partir de datos de MITECO.
-url: https://dieghernan.github.io
-baseurl: "/gifs"
-repository: dieghernan/gifs
-timezone: Europe/Madrid
+# Address. A project site under dieghernan.github.io.
+url                 :     https://dieghernan.github.io
+baseurl             :     /gifs
+repository          :     dieghernan/gifs
+timezone            :     Europe/Madrid
 
-# Sharing images
-social_image: https://dieghernan.github.io/gifs/assets/social-preview.jpg
-social_image_alt: Grandes incendios forestales en España, 2010–2026. Mapa oscuro
-  con círculos naranjas proporcionales a la superficie forestal quemada.
-social_image_width: 1200
-social_image_height: 630
-social_image_type: image/jpeg
-
-x_handle: dhernangomez
-fa_version: 7
-
-# Author and publisher
-author:
-  name: dieghernan
-  url: https://dieghernan.github.io/
-  avatar: https://dieghernan.github.io/assets/img/site/avatar.png
-  location: Madrid, España
-  links:
-  - url: https://x.com/dhernangomez
-    icon: fab fa-square-x-twitter
-    label: Twitter/X
-  - url: https://fosstodon.org/@dhernangomez
-    icon: fa-brands fa-mastodon
-    label: Mastodon
-  - url: https://bsky.app/profile/dieghernan.bsky.social
-    icon: fa-brands fa-square-bluesky
-    label: Bluesky
-  - url: https://github.com/dieghernan/
-    icon: fab fa-github
-    label: GitHub
-  - url: https://stackoverflow.com/users/7877917/dieghernan
-    icon: fab fa-stack-overflow
-    label: Stack Overflow
-  - url: https://orcid.org/0000-0001-8457-4658
-    icon: fa-brands fa-orcid
-    label: ORCID
+# Sharing and structured data.
+x_handle            :     dhernangomez
+social_image        :     https://dieghernan.github.io/gifs/assets/social-preview.jpg
+social_image_alt    :     Grandes incendios forestales en España, 2010–2026. Mapa oscuro con círculos naranjas proporcionales a la superficie forestal quemada.
+social_image_width  :     1200
+social_image_height :     630
+social_image_type   :     image/jpeg
+social_locale       :     es_ES
 publisher:
   type: Person
   name: dieghernan
   url: https://dieghernan.github.io/
   image: https://dieghernan.github.io/assets/img/site/avatar.png
 
-# Navigation
-navbar:
-  expand: always
-  brand:
-    title: '<span class="brand-flame me-1" aria-hidden="true"></span> GIFs'
-  nav:
-  - title: <i class="fab fa-github me-1" aria-hidden="true"></i><span
-      class="d-none">GitHub</span><span class="visually-hidden">Repositorio
-      de este proyecto en GitHub</span>
-    url: https://github.com/dieghernan/gifs
+# Icons. Font Awesome Free covers ORCID and R, which Bootstrap Icons lack.
+fa_version          :     7
 
-footer:
-  links:
-  - label: Stack Overflow
-    icon: fab fa-stack-overflow
-    url: https://stackoverflow.com/users/7877917/dieghernan
-  - label: GitHub
-    icon: fab fa-github
-    url: https://github.com/dieghernan/
-  - label: Blog
-    icon: fas fa-blog
-    url: https://dieghernan.github.io/
-  - label: RPubs
-    icon: fab fa-r-project
-    url: https://rpubs.com/dieghernan
-
-# Appearance
-google_fonts:
-- url: https://fonts.googleapis.com/css2?family=Fira+Code&family=Fira+Sans&display=swap
-chulapa-skin:
-  skin: deeply
-  vars:
-    font-family-base: Fira Sans
-    headings-font-family: Fira Sans
-    font-family-monospace: '"Fira Code", monospace'
-
-# Content and build settings
+# Pages.
 defaults:
-- scope:
-    path: ''
-  values:
-    layout: default
-    header_type: base
-    show_sociallinks: true
-include:
-- _pages
-compress_html:
-  clippings: all
-  blanklines: true
-markdown: kramdown
-highlighter: rouge
-lsi: false
-excerpt_separator: "\n\n"
-kramdown:
-  input: GFM
-  hard_wrap: false
-  auto_ids: true
-  footnote_nr: 1
-  footnote_backlink: "&uarr;"
-  entity_output: as_char
-  toc_levels: 2..6
-  smart_quotes: lsquo,rsquo,ldquo,rdquo
-  enable_coderay: false
-incremental: false
-exclude:
-- data-raw
-- data-derived
-- gifs-miteco-audit
-- dev
-- tests
-- scripts
-- LICENSE
-- README.md
-- Gemfile
-- vendor
-- rdata
-- AGENTS.md
-- Gemfile.lock
-- ".bundle"
-- .Rproj.user
-- gifs.Rproj
+  - scope:
+      path: ""
+    values:
+      layout: default
+      header_type: base
+      show_sociallinks: true
+
+# Jekyll.
 plugins:
-- jekyll-remote-theme
-- jekyll-github-metadata
-- jekyll-include-cache
-- jekyll-sitemap
+  - jekyll-remote-theme
+  - jekyll-sitemap
+  - jekyll-github-metadata
+
+include:
+  - _pages
+
+exclude:
+  - data-raw
+  - data-derived
+  - gifs-miteco-audit
+  - dev
+  - tests
+  - scripts
+  - rdata
+  - LICENSE
+  - README.md
+  - AGENTS.md
+  - Gemfile
+  - Gemfile.lock
+  - vendor
+  - .bundle
+  - .Rproj.user
+  - gifs.Rproj
+
+kramdown:
+  toc_levels: 2..6
+  footnote_backlink: "&uarr;"
+  smart_quotes: lsquo,rsquo,ldquo,rdquo
+
+# Dart Sass compiles the theme stylesheets and assets/css/custom.scss.
 sass:
-  sass_dir: _sass
   style: compressed
-  quiet_deps: true
-  silence_deprecations:
-  - import
-  - global-builtin
-  - color-functions
-  - abs-percent
-  - function-units
-  - if-function
