@@ -134,6 +134,8 @@ exclude:
 - AGENTS.md
 - Gemfile.lock
 - ".bundle"
+- .Rproj.user
+- gifs.Rproj
 plugins:
 - jekyll-remote-theme
 - jekyll-github-metadata
