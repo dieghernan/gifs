@@ -80,7 +80,20 @@ function initializePhotoSwipe(root = document) {
     return bootstrap;
   };
 
+  // The gallery carries the viewer's labels in the page's language.
+  const viewerText = ({ dataset }) => ({
+    label: dataset.viewerLabel || "Image gallery",
+    options: {
+      closeTitle: dataset.viewerClose || "Close",
+      zoomTitle: dataset.viewerZoom || "Zoom",
+      arrowPrevTitle: dataset.viewerPrevious || "Previous",
+      arrowNextTitle: dataset.viewerNext || "Next",
+      errorMsg: dataset.viewerError || "The image cannot be loaded.",
+    },
+  });
+
   for (const gallery of root.querySelectorAll("[data-photoswipe-gallery]")) {
+    const text = viewerText(gallery);
     const links = Array.from(gallery.querySelectorAll("a.chulapa-photoswipe-item"));
     if (!links.length) continue;
 
@@ -137,6 +150,7 @@ function initializePhotoSwipe(root = document) {
 
         const reduced = view.matchMedia?.("(prefers-reduced-motion: reduce)").matches;
         const viewer = new PhotoSwipe({
+          ...text.options,
           dataSource,
           index,
           returnFocus: false,
@@ -179,7 +193,7 @@ function initializePhotoSwipe(root = document) {
 
         viewer.init();
         viewer.element.setAttribute("aria-modal", "true");
-        viewer.element.setAttribute("aria-label", "Image gallery");
+        viewer.element.setAttribute("aria-label", text.label);
       } catch (error) {
         release();
         console.warn("Unable to open PhotoSwipe; opening the original image", error);

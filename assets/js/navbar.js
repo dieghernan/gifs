@@ -52,6 +52,8 @@ if (bundle && menu) {
   colorMode?.classList.add("nav-overflow-keep");
   menu.querySelector(".nav-link.active")?.closest(".nav-item")?.classList.add("nav-overflow-keep");
 
+  // navbar-classic.html writes the label in the page's language.
+  const moreLabel = drawer.dataset.moreLabel || "More";
   let toggleItem = null;
   const enable = () => {
     menu.classList.add("nav");
@@ -59,11 +61,12 @@ if (bundle && menu) {
     toggleItem.className = "nav-item nav-overflow-item d-none";
     toggleItem.innerHTML =
       '<button class="nav-link nav-overflow-toggle" type="button" data-bs-toggle="menu" ' +
-      'data-bs-placement="bottom-end" aria-expanded="false" aria-label="More">' +
+      'data-bs-placement="bottom-end" aria-expanded="false">' +
       '<svg class="nav-overflow-icon" width="16" height="16" fill="currentColor" viewBox="0 0 16 16" aria-hidden="true">' +
       '<path d="M3 9.5a1.5 1.5 0 1 1 0-3 1.5 1.5 0 0 1 0 3m5 0a1.5 1.5 0 1 1 0-3 1.5 1.5 0 0 1 0 3m5 0a1.5 1.5 0 1 1 0-3 1.5 1.5 0 0 1 0 3"/>' +
       '</svg></button>' +
       '<div class="menu nav-overflow-menu"></div>';
+    toggleItem.querySelector(".nav-overflow-toggle").setAttribute("aria-label", moreLabel);
     if (colorMode) colorMode.before(toggleItem);
     else menu.append(toggleItem);
     wrapper.classList.remove("d-contents");
