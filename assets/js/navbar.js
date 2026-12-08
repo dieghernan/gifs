@@ -5,6 +5,31 @@ if (header) {
   }).observe(header);
 }
 
+// Browsers that tint their toolbar from theme-color, such as Chrome on
+// Android, take the navbar background and follow the color mode. A
+// theme-color tag written by the site wins.
+const navbar = header?.querySelector(".chulapa-navbar");
+if (navbar && !document.querySelector('meta[name="theme-color"]')) {
+  const themeColor = document.createElement("meta");
+  themeColor.name = "theme-color";
+  // Painting the computed color turns any CSS color, such as oklch(), into sRGB.
+  const pixel = new OffscreenCanvas(1, 1).getContext("2d", { willReadFrequently: true });
+  const syncThemeColor = () => {
+    pixel.clearRect(0, 0, 1, 1);
+    pixel.fillStyle = getComputedStyle(navbar).backgroundColor;
+    pixel.fillRect(0, 0, 1, 1);
+    const [red, green, blue, alpha] = pixel.getImageData(0, 0, 1, 1).data;
+    if (alpha < 255) {
+      themeColor.remove();
+      return;
+    }
+    themeColor.content = `#${[red, green, blue].map((value) => value.toString(16).padStart(2, "0")).join("")}`;
+    if (!themeColor.isConnected) document.head.append(themeColor);
+  };
+  syncThemeColor();
+  new MutationObserver(syncThemeColor).observe(document.documentElement, { attributeFilter: ["data-bs-theme"] });
+}
+
 // Close a drawer before following a link to a section of the same page, such
 // as a menu item or a side table of contents entry.
 // Responsive drawers, such as lg:drawer, count too.
