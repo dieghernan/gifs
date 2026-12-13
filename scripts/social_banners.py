@@ -16,6 +16,7 @@ ROOT = Path(__file__).resolve().parents[1]
 ASSETS = ROOT / "scripts/assets"
 ORANGE = "#ff550b"
 SCALE = 2
+LAT_PX = 52
 
 
 def render(width, height, filename):
@@ -23,9 +24,14 @@ def render(width, height, filename):
     canvas = Image.new("RGB", (width*SCALE, height*SCALE), "black")
     draw = ImageDraw.Draw(canvas)
 
+    # Keep one map scale on both axes and shrink longitude by cos(40°),
+    # so the peninsula keeps its proportions on every card size.
+    map_scale = min(sx, sy)
+    lon_px = LAT_PX * math.cos(math.radians(40))
+
     def project(lon, lat):
-        return ((565 + (lon + 10) * 48) * sx,
-                (95 + (44.5 - lat) * 52) * sy)
+        return (922 * sx + (lon + 2.5) * lon_px * map_scale,
+                95 * sy + (44.5 - lat) * LAT_PX * map_scale)
 
     regions = json.loads((ASSETS / "regions.geojson").read_text())
     for feature in regions["features"]:
@@ -61,14 +67,14 @@ def render(width, height, filename):
     glow_draw = ImageDraw.Draw(glow)
     for point, area in totals.items():
         x, y = project(*point)
-        r = max(1.6, math.sqrt(area) * .047) * sx
+        r = max(1.6, math.sqrt(area) * .047) * map_scale
         glow_draw.ellipse((x-r*2, y-r*2, x+r*2, y+r*2), fill="#b62203")
     from PIL import ImageChops
     canvas = ImageChops.add(canvas, glow.filter(ImageFilter.GaussianBlur(12*SCALE)))
     draw = ImageDraw.Draw(canvas)
     for point, area in sorted(totals.items(), key=lambda item: -item[1]):
         x, y = project(*point)
-        r = max(1.6, math.sqrt(area) * .047) * sx
+        r = max(1.6, math.sqrt(area) * .047) * map_scale
         draw.ellipse((x-r, y-r, x+r, y+r), fill=ORANGE)
 
     mask = Image.new("L", canvas.size)
