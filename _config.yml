@@ -129,6 +129,7 @@ plugins:
 include:
   - _pages
 
+# Jekyll already leaves out the Gemfile, its lockfile, vendor/bundle and dotfiles.
 exclude:
   - data-raw
   - data-derived
@@ -140,12 +141,14 @@ exclude:
   - LICENSE
   - README.md
   - AGENTS.md
-  - Gemfile
-  - Gemfile.lock
+  - CHANGELOG.md
+  - RELEASE.md
+  - CITATION.cff
+  - sessioninfo.txt
+  - main.png
+  - main_inset1.png
   - vendor
-  - .bundle
-  - .Rproj.user
-  - gifs.Rproj
+  - "*.Rproj"
 
 kramdown:
   toc_levels: 2..6
@@ -155,3 +158,4 @@ kramdown:
 # Dart Sass compiles the theme stylesheets and assets/css/custom.scss.
 sass:
   style: compressed
+  sourcemap: never        # Without it, Jekyll also publishes a .map file per stylesheet.
