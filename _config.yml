@@ -9,30 +9,29 @@
 title               :     GIFs
 description         :     Infografía de grandes incendios forestales en España, elaborada con R a partir de datos de MITECO.
 subtitle            :     Grandes incendios forestales en España
-title_separator     :     # default[·]
 lang                :     es-ES
 
 author:
-  name              :     dieghernan
-  url               :     https://dieghernan.github.io/
-  avatar            :     https://dieghernan.github.io/assets/img/site/avatar.png
-  location          :     Madrid, España
-  x_handle          :     dhernangomez
+  name: dieghernan
+  url: https://dieghernan.github.io/
+  avatar: https://dieghernan.github.io/assets/img/site/avatar.png
+  location: Madrid, España
+  x_handle: dhernangomez
   links:
     - url: https://x.com/dhernangomez
-      icon: fab fa-square-x-twitter
+      icon: bi bi-twitter-x
       label: Twitter/X
     - url: https://fosstodon.org/@dhernangomez
-      icon: fa-brands fa-mastodon
+      icon: bi bi-mastodon
       label: Mastodon
     - url: https://bsky.app/profile/dieghernan.bsky.social
-      icon: fa-brands fa-square-bluesky
+      icon: bi bi-bluesky
       label: Bluesky
     - url: https://github.com/dieghernan/
-      icon: fab fa-github
+      icon: bi bi-github
       label: GitHub
     - url: https://stackoverflow.com/users/7877917/dieghernan
-      icon: fab fa-stack-overflow
+      icon: bi bi-stack-overflow
       label: Stack Overflow
     - url: https://orcid.org/0000-0001-8457-4658
       icon: fa-brands fa-orcid
@@ -57,27 +56,27 @@ navbar:
   brand:
     title           :     '<span class="brand-flame me-1" aria-hidden="true"></span> GIFs'
   nav:
-    - title: <i class="fab fa-github me-1" aria-hidden="true"></i><span
-        class="visually-hidden">Repositorio de este proyecto en GitHub</span>
+    - title: <i class="bi bi-github me-1" aria-hidden="true"></i><span
+        class="visually-hidden">Repositorio en GitHub</span>
       url: https://github.com/dieghernan/gifs
 
 footer:
   links:
-  - label: Blog
-    url:   https://dieghernan.github.io/
-    icon:  bi bi-journal-text
-  - label: GitHub
-    icon:  bi bi-github
-    url:   https://github.com/dieghernan/
-  - url:   https://x.com/dhernangomez
-    icon:  bi bi-twitter-x
-    label: Twitter/X
-  - url:   https://fosstodon.org/@dhernangomez
-    icon:  bi bi-mastodon
-    label: Mastodon
-  - url:   https://bsky.app/profile/dieghernan.bsky.social
-    icon:  bi bi-bluesky
-    label: Bluesky
+    - label: Blog
+      icon: bi bi-journal-text
+      url: https://dieghernan.github.io/
+    - label: GitHub
+      icon: bi bi-github
+      url: https://github.com/dieghernan/
+    - label: Twitter/X
+      icon: bi bi-twitter-x
+      url: https://x.com/dhernangomez
+    - label: Mastodon
+      icon: bi bi-mastodon
+      url: https://fosstodon.org/@dhernangomez
+    - label: Bluesky
+      icon: bi bi-bluesky
+      url: https://bsky.app/profile/dieghernan.bsky.social
 
 google_fonts:
   - url: https://fonts.googleapis.com/css2?family=Fira+Code&family=Fira+Sans&display=swap
@@ -101,14 +100,13 @@ social_image_alt    :     Grandes incendios forestales en España, 2010–2026. 
 social_image_width  :     1200
 social_image_height :     630
 social_image_type   :     image/jpeg
-social_locale       :     es_ES
 publisher:
   type: Person
   name: dieghernan
   url: https://dieghernan.github.io/
   image: https://dieghernan.github.io/assets/img/site/avatar.png
 
-# Icons. Font Awesome Free covers ORCID and R, which Bootstrap Icons lack.
+# Icons. Font Awesome Free provides the ORCID icon, missing from Bootstrap Icons.
 fa_version          :     7
 
 # Pages.

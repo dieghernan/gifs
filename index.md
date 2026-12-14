@@ -16,7 +16,7 @@ excerpt: |
     Elaborada con R.
 project_links:
     - url: https://github.com/dieghernan/gifs/
-      icon: fab fa-github my-3
+      icon: bi bi-github
       label: GitHub
 ---
 
