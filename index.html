@@ -136,7 +136,7 @@
         </div>
       </nav>
     </header>
-    <main class="h-entry" id="chulapa-content" tabindex="-1">
+    <main class="h-entry" data-bs-spy="scroll" data-bs-target="#sidetoc" id="chulapa-content" tabindex="-1">
       <a class="u-url" href="https://dieghernan.github.io/gifs/" hidden>https://dieghernan.github.io/gifs/</a>
       <data class="u-photo u-featured" value="https://dieghernan.github.io/gifs/assets/social-preview.jpg" hidden></data>
       <data class="dt-published" value="2025-02-21T00:00:00+01:00" hidden></data>
@@ -178,7 +178,7 @@
           </div>
         </div>
         <div class="row justify-content-center">
-          <article class="lg:col-8 py-5">
+          <article class="lg:col-8 lg:offset-2 py-5">
             <div class="e-content">
               <p>Este proyecto reúne datos estructurados de grandes incendios forestales
 (GIF) en España, con al menos 500 hectáreas forestales quemadas, y el código
@@ -197,40 +197,40 @@ registros sin correspondencia conservan su informe o avance de origen.
 Las exportaciones no prueban cobertura anual completa. En 2023 no hay
 registros de siete provincias. No es un servicio de seguimiento en tiempo real.</p>
 
-<p><img src="gif_spain.png" alt="Mapa de incendios con coordenadas EGIF cuando están disponibles y ubicaciones municipales de respaldo. El tamaño representa la superficie forestal quemada." /></p>
+<p><a href="gif_spain.png" data-photoswipe="image"><img src="gif_spain.png" alt="Mapa de incendios con coordenadas EGIF cuando están disponibles y ubicaciones municipales de respaldo. El tamaño representa la superficie forestal quemada." /></a></p>
 
-<div class="dataset-downloads">
+<div class="my-9">
   
   
   
   
-  <section class="card h-100 dataset-download-card" aria-labelledby="dataset-parts">
+  <section class="card h-100 mb-5" aria-labelledby="dataset-parts">
     <div class="card-body d-flex flex-column">
-      <h2 class="h5" id="dataset-parts" aria-label="Partes EGIF"><a href="#dataset-parts">Partes EGIF</a><a href="#dataset-parts" class="chulapa-heading-anchor" title="Enlace permanente a Partes EGIF"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Enlace permanente a Partes EGIF</span></a></h2>
+      <h2 class="h5" id="dataset-parts" aria-label="Partes EGIF">Partes EGIF<a href="#dataset-parts" class="chulapa-heading-anchor" title="Enlace permanente a Partes EGIF"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Enlace permanente a Partes EGIF</span></a></h2>
       <p>Partes de grandes incendios forestales de 2010–2023, con identificadores, superficies, causa, procedencia y coordenadas. Un incendio puede tener varios partes.</p>
       <p class="small">329 registros · 202 puntos · EPSG:4326</p>
-      <div class="mt-auto dataset-download-actions">
+      <div class="mt-auto d-flex flex-wrap gap-2">
         
           
           
           
           
           
-          <a class="btn btn-outline theme-info btn-sm mb-3" href="https://raw.githubusercontent.com/dieghernan/gifs/fa5787126c672a185fbfc5763506c68dc3fc58ba/rdata/egif_parts.csv" download="" aria-label="Descargar Partes EGIF en CSV (186,3 kB)">CSV · 186,3 kB</a>
+          <a class="btn btn-outline theme-info btn-sm" href="https://raw.githubusercontent.com/dieghernan/gifs/fa5787126c672a185fbfc5763506c68dc3fc58ba/rdata/egif_parts.csv" download="" aria-label="Descargar Partes EGIF en CSV (186,3 kB)">CSV · 186,3 kB</a>
         
           
           
           
           
           
-          <a class="btn btn-outline theme-info btn-sm mb-3" href="https://raw.githubusercontent.com/dieghernan/gifs/fa5787126c672a185fbfc5763506c68dc3fc58ba/rdata/egif_parts.json" download="" aria-label="Descargar Partes EGIF en JSON (566,3 kB)">JSON · 566,3 kB</a>
+          <a class="btn btn-outline theme-info btn-sm" href="https://raw.githubusercontent.com/dieghernan/gifs/fa5787126c672a185fbfc5763506c68dc3fc58ba/rdata/egif_parts.json" download="" aria-label="Descargar Partes EGIF en JSON (566,3 kB)">JSON · 566,3 kB</a>
         
           
           
           
           
           
-          <a class="btn btn-outline theme-info btn-sm mb-3" href="https://raw.githubusercontent.com/dieghernan/gifs/fa5787126c672a185fbfc5763506c68dc3fc58ba/rdata/egif_parts.geojson" download="" aria-label="Descargar Partes EGIF en GeoJSON (692,4 kB)">GeoJSON · 692,4 kB</a>
+          <a class="btn btn-outline theme-info btn-sm" href="https://raw.githubusercontent.com/dieghernan/gifs/fa5787126c672a185fbfc5763506c68dc3fc58ba/rdata/egif_parts.geojson" download="" aria-label="Descargar Partes EGIF en GeoJSON (692,4 kB)">GeoJSON · 692,4 kB</a>
         
       </div>
     </div>
@@ -239,33 +239,33 @@ registros de siete provincias. No es un servicio de seguimiento en tiempo real.<
   
   
   
-  <section class="card h-100 dataset-download-card" aria-labelledby="dataset-fires">
+  <section class="card h-100 mb-5" aria-labelledby="dataset-fires">
     <div class="card-body d-flex flex-column">
-      <h2 class="h5" id="dataset-fires" aria-label="Incendios"><a href="#dataset-fires">Incendios</a><a href="#dataset-fires" class="chulapa-heading-anchor" title="Enlace permanente a Incendios"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Enlace permanente a Incendios</span></a></h2>
+      <h2 class="h5" id="dataset-fires" aria-label="Incendios">Incendios<a href="#dataset-fires" class="chulapa-heading-anchor" title="Enlace permanente a Incendios"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Enlace permanente a Incendios</span></a></h2>
       <p>Vista conciliada de incendios de 2010–2026. Utiliza EGIF cuando existe una correspondencia documentada y conserva informes y avances de respaldo, con notas y estado de conciliación.</p>
       <p class="small">455 registros · 455 puntos · EPSG:4326</p>
-      <div class="mt-auto dataset-download-actions">
+      <div class="mt-auto d-flex flex-wrap gap-2">
         
           
           
           
           
           
-          <a class="btn btn-outline theme-info btn-sm mb-3" href="https://raw.githubusercontent.com/dieghernan/gifs/fa5787126c672a185fbfc5763506c68dc3fc58ba/rdata/gif_d2010.csv" download="" aria-label="Descargar Incendios en CSV (128,5 kB)">CSV · 128,5 kB</a>
+          <a class="btn btn-outline theme-info btn-sm" href="https://raw.githubusercontent.com/dieghernan/gifs/fa5787126c672a185fbfc5763506c68dc3fc58ba/rdata/gif_d2010.csv" download="" aria-label="Descargar Incendios en CSV (128,5 kB)">CSV · 128,5 kB</a>
         
           
           
           
           
           
-          <a class="btn btn-outline theme-info btn-sm mb-3" href="https://raw.githubusercontent.com/dieghernan/gifs/fa5787126c672a185fbfc5763506c68dc3fc58ba/rdata/gif_d2010.json" download="" aria-label="Descargar Incendios en JSON (328,0 kB)">JSON · 328,0 kB</a>
+          <a class="btn btn-outline theme-info btn-sm" href="https://raw.githubusercontent.com/dieghernan/gifs/fa5787126c672a185fbfc5763506c68dc3fc58ba/rdata/gif_d2010.json" download="" aria-label="Descargar Incendios en JSON (328,0 kB)">JSON · 328,0 kB</a>
         
           
           
           
           
           
-          <a class="btn btn-outline theme-info btn-sm mb-3" href="https://raw.githubusercontent.com/dieghernan/gifs/fa5787126c672a185fbfc5763506c68dc3fc58ba/rdata/gif_d2010.geojson" download="" aria-label="Descargar Incendios en GeoJSON (472,0 kB)">GeoJSON · 472,0 kB</a>
+          <a class="btn btn-outline theme-info btn-sm" href="https://raw.githubusercontent.com/dieghernan/gifs/fa5787126c672a185fbfc5763506c68dc3fc58ba/rdata/gif_d2010.geojson" download="" aria-label="Descargar Incendios en GeoJSON (472,0 kB)">GeoJSON · 472,0 kB</a>
         
       </div>
     </div>
@@ -331,38 +331,11 @@ capital municipal cuando no están disponibles. Son ubicaciones de
 referencia, no perímetros. En incendios con varios partes, la vista de
 incendios identifica el parte del que toma el punto de referencia.</p>
 
-<p>La cita siguiente corresponde a la versión <strong>2.0.0</strong>, que incorporó la
-migración a EGIF y está archivada en Zenodo.</p>
-
-<!-- citation:start; generated by scripts/citation.rb -->
-<h2 id="cómo-citar" aria-label="Cómo citar">Cómo citar<a href="#cómo-citar" class="chulapa-heading-anchor" title="Enlace permanente a Cómo citar"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Enlace permanente a Cómo citar</span></a></h2>
-
-<blockquote>
-  <p>Hernangómez, D. (2026). <em>Grandes incendios forestales en España</em>
-(Version 2.0.0) [Data set].
-https://doi.org/10.5281/zenodo.23932940</p>
-</blockquote>
-
-<details>
-  <summary>Referencia en BibTeX</summary>
-
-  <div class="language-bibtex highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="nc">@misc</span><span class="p">{</span><span class="nl">hernangomez_grandes_incendios</span><span class="p">,</span>
-  <span class="na">author</span> <span class="p">=</span> <span class="s">{Hernangómez, Diego}</span><span class="p">,</span>
-  <span class="na">title</span> <span class="p">=</span> <span class="s">{Grandes incendios forestales en España}</span><span class="p">,</span>
-  <span class="na">year</span> <span class="p">=</span> <span class="s">{2026}</span><span class="p">,</span>
-  <span class="na">version</span> <span class="p">=</span> <span class="s">{2.0.0}</span><span class="p">,</span>
-  <span class="na">doi</span> <span class="p">=</span> <span class="s">{10.5281/zenodo.23932940}</span><span class="p">,</span>
-  <span class="na">url</span> <span class="p">=</span> <span class="s">{https://doi.org/10.5281/zenodo.23932940}</span><span class="p">,</span>
-  <span class="na">note</span> <span class="p">=</span> <span class="s">{Data set}</span>
-<span class="p">}</span>
-</code></pre></div>  </div>
-
-</details>
-
-<p>El <a href="https://doi.org/10.5281/zenodo.23929996">DOI general</a> reúne las versiones del proyecto.
-Para identificar los datos utilizados en un análisis, cite el DOI de la
-versión correspondiente.
-<!-- citation:end --></p>
+<p>La cita del final de la página corresponde a la versión
+<strong>2.0.0</strong>, que incorporó la migración a EGIF y está
+archivada en Zenodo. El <a href="https://doi.org/10.5281/zenodo.23929996">DOI general</a>
+reúne las versiones del proyecto. Para identificar los datos utilizados en un
+análisis, cite el DOI de la versión correspondiente.</p>
 
 <h2 id="referencias" aria-label="Referencias">Referencias<a href="#referencias" class="chulapa-heading-anchor" title="Enlace permanente a Referencias"><i class="bi bi-link-45deg" aria-hidden="true"></i><span class="visually-hidden">Enlace permanente a Referencias</span></a></h2>
 
@@ -370,7 +343,48 @@ versión correspondiente.
 <a href="https://dominicroye.github.io/blog/firefly-maps/">https://dominicroye.github.io/blog/firefly-maps/</a>.</p>
 
             </div>
+            <section class="chulapa-citation mt-7 border-start border-3 ps-5 small" aria-labelledby="chulapa-citation-label">
+              <h2 class="fs-md fw-bold mb-2" id="chulapa-citation-label">Cómo citar esta publicación</h2>
+              <p class="fg-2 mb-2">Para citar este trabajo, usa esta referencia:</p>
+              <p class="chulapa-citation-text ps-5 mb-3" lang="en">
+                Hernangómez, D. (2026). <cite><span lang="es-ES">Grandes incendios forestales en España</span></cite>. <span lang="es-ES">Zenodo</span>. <a class="text-break" href="https://doi.org/10.5281/zenodo.23932940">https://doi.org/10.5281/zenodo.23932940</a>
+              </p>
+              <details>
+                <summary>BibTeX</summary>
+                <div class="language-bibtex highlighter-rouge mt-3">
+                  <div class="highlight">
+                    <pre class="highlight"><code lang="en"><span class="nc">@misc</span>{<span class="nl">hernangomez_grandes_incendios</span>,
+  <span class="na">author</span> = <span class="s">{Hernangómez, Diego}</span>,
+  <span class="na">title</span> = <span class="s">{Grandes incendios forestales en España}</span>,
+  <span class="na">year</span> = <span class="s">{2026}</span>,
+  <span class="na">howpublished</span> = <span class="s">{Zenodo}</span>,
+  <span class="na">doi</span> = <span class="s">{10.5281/zenodo.23932940}</span>,
+  <span class="na">url</span> = <span class="s">{https://dieghernan.github.io/gifs/}</span>,
+}</code></pre>
+                  </div>
+                </div>
+              </details>
+            </section>
           </article>
+          <div class="chulapa-sidetoc lg:col-2 print:d-none">
+            <div class="chulapa-sidetoc-toggle d-flex justify-content-center lg:d-none">
+              <button class="btn-solid theme-inverse rounded-pill" type="button"
+                      data-bs-toggle="drawer" data-bs-target="#chulapa-sidetoc" aria-controls="chulapa-sidetoc">
+                <i class="bi bi-list" aria-hidden="true"></i>En esta página
+              </button>
+            </div>
+            <dialog class="lg:drawer drawer-bottom" id="chulapa-sidetoc" aria-labelledby="chulapa-sidetoc-title">
+              <div class="drawer-header">
+                <h2 class="drawer-title" id="chulapa-sidetoc-title">En esta página</h2>
+                <button type="button" class="btn-close" data-bs-dismiss="drawer" aria-label="Cerrar el índice"></button>
+              </div>
+              <div class="drawer-body">
+                <nav id="sidetoc" aria-label="Índice lateral">
+                  <ul class="nav flex-column"><li class="nav-item d-block"><a href="#dataset-parts" class="nav-link">Partes EGIF</a></li><li class="nav-item d-block"><a href="#dataset-fires" class="nav-link">Incendios</a></li><li class="nav-item d-block"><a href="#fuentes-y-tratamiento" class="nav-link">Fuentes y tratamiento</a></li><li class="nav-item d-block"><a href="#referencias" class="nav-link">Referencias</a></li></ul>
+                </nav>
+              </div>
+            </dialog>
+          </div>
         </div>
       </div>
     </main>
@@ -400,6 +414,16 @@ versión correspondiente.
     <script type="module" data-bootstrap-bundle src="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/js/bootstrap.bundle.min.js"
             integrity="sha384-+PW0IDVGGwmpaBQvcXY+W0BcpHpITFB3dSfSoGvDdHtLbrLpSbpGcvtQRM/BJpz+" crossorigin="anonymous"></script>
     <script type="module" src="https://dieghernan.github.io/gifs/assets/js/navbar.js"></script>
+    <script type="module" src="https://dieghernan.github.io/gifs/assets/js/chulapa_photoswipe.js" data-chulapa-photoswipe
+            data-viewer-label="Galería de imágenes"
+            data-viewer-image="Visor de imágenes"
+            data-viewer-open-number="Abrir la imagen %number%"
+            data-viewer-close="Cerrar"
+            data-viewer-zoom="Ampliar"
+            data-viewer-previous="Anterior"
+            data-viewer-next="Siguiente"
+            data-viewer-error="No se puede cargar la imagen."></script>
+    <script type="module" src="https://dieghernan.github.io/gifs/assets/js/sidetoc.js"></script>
     <script type="module" src="https://dieghernan.github.io/gifs/assets/js/clipboard/chulapa_clipboard.js" data-chulapa-clipboard
             data-label="Copiar el código"
             data-copied="¡Copiado!"
