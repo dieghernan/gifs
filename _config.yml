@@ -106,8 +106,6 @@ publisher:
   url: https://dieghernan.github.io/
   image: https://dieghernan.github.io/assets/img/site/avatar.png
 
-# Icons. Font Awesome Free provides the ORCID icon, missing from Bootstrap Icons.
-
 # Pages.
 defaults:
   - scope:
@@ -146,6 +144,7 @@ exclude:
   - main_inset1.png
   - vendor
   - "*.Rproj"
+  - assets/github-preview.jpg # Uploaded by hand to the repository settings.
 
 kramdown:
   toc_levels: 2..6

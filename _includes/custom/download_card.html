@@ -1,7 +1,7 @@
 {% assign resources = site.data.structured_data.croissant.resources %}
 {% assign summary = site.data.dataset_summary %}
 {% assign formats = 'CSV,JSON,GeoJSON' | split: ',' %}
-<div class="dataset-downloads">
+<div class="my-9">
   {% for resource in resources %}
   {% assign dataset_id = site.data.catalog.url | append: '#dataset-' | append: resource.recordSet %}
   {% assign dataset = site.data.catalog.hasPart | where: '@id', dataset_id | first %}
@@ -16,19 +16,19 @@
     {% assign count = summary.fire_view_records %}
     {% assign points = summary.fire_view_points %}
   {% endif %}
-  <section class="card h-100 dataset-download-card" aria-labelledby="dataset-{{ resource.recordSet }}">
+  <section class="card h-100 mb-5" aria-labelledby="dataset-{{ resource.recordSet }}">
     <div class="card-body d-flex flex-column">
-      <h2 class="h5" id="dataset-{{ resource.recordSet }}"><a href="#dataset-{{ resource.recordSet }}">{{ title }}</a></h2>
+      <h2 class="h5" id="dataset-{{ resource.recordSet }}">{{ title }}</h2>
       <p>{{ description }}</p>
       <p class="small">{{ count }} registros · {{ points }} puntos · EPSG:4326</p>
-      <div class="mt-auto dataset-download-actions">
+      <div class="mt-auto d-flex flex-wrap gap-2">
         {% for format in formats %}
           {% assign download_id = resource.id %}
           {% if format == 'JSON' %}{% assign download_id = download_id | append: '-json' %}{% endif %}
           {% if format == 'GeoJSON' %}{% assign download_id = download_id | append: '-geojson' %}{% endif %}
           {% assign file = dataset.distribution | where: '@id', download_id | first %}
           {% assign size_kb = file.contentSize | remove: ' bytes' | plus: 0 | divided_by: 1000.0 | round: 1 | replace: '.', ',' %}
-          <a class="btn btn-outline theme-info btn-sm mb-3" href="{{ file.contentUrl }}" download aria-label="Descargar {{ title }} en {{ format }} ({{ size_kb }} kB)">{{ format }} · {{ size_kb }} kB</a>
+          <a class="btn btn-outline theme-info btn-sm" href="{{ file.contentUrl }}" download aria-label="Descargar {{ title }} en {{ format }} ({{ size_kb }} kB)">{{ format }} · {{ size_kb }} kB</a>
         {% endfor %}
       </div>
     </div>

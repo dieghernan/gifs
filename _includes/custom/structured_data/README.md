@@ -15,8 +15,9 @@ graph. The collection embeds the complete creator Person with its stable
 `#author` identifier, so no separate author entity is emitted.
 
 `CITATION.cff` is the source for the version DOI, release date and citation.
-Run `ruby scripts/citation.rb` to generate the citation sections in README and
-index and `_data/citation.json`. The download card reads that same JSON;
+Run `ruby scripts/citation.rb` to generate the citation section in README and
+`_data/citation.json`, and to check the home page's `citation` front matter,
+which chulapa2 displays. The download card reads that same JSON;
 `build_croissant.py` uses it for `version`, `identifier`, `sameAs` and `citeAs`.
 Before Zenodo assigns a version DOI, the citation uses the tagged GitHub
 release URL. After archiving, add the DOI to both citation fields in

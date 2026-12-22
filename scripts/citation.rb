@@ -1,4 +1,5 @@
-# Generate citations and release metadata from CITATION.cff.
+# Generate the README citation and release metadata from CITATION.cff.
+# The website uses chulapa2's citation, checked here against the same file.
 require "yaml"
 require "date"
 require "json"
@@ -66,7 +67,7 @@ block = <<~MARKDOWN
 MARKDOWN
 
 outputs = { "_data/citation.json" => JSON.pretty_generate(release) + "\n" }
-%w[README.md index.md].each do |file|
+%w[README.md].each do |file|
   original = File.read(File.join(root, file), encoding: "UTF-8").gsub("\r\n", "\n")
   pattern = if original.include?("<!-- citation:start;")
     /<!-- citation:start;.*?<!-- citation:end -->\n*/m
@@ -85,3 +86,16 @@ outputs.each do |file, output|
     File.write(path, output, encoding: "UTF-8")
   end
 end
+
+page = File.read(File.join(root, "index.md"), encoding: "UTF-8")
+front_matter = YAML.safe_load(page[/\A---\r?\n(.*?)^---/m, 1], permitted_classes: [Date])
+site = front_matter.fetch("citation")
+expected = {
+  "title" => citation.fetch("title"),
+  "issued" => citation.fetch("year").to_s,
+  "doi" => citation.fetch("doi"),
+  "author" => citation.fetch("authors").map { |author| { "given" => author.fetch("given-names"), "family" => author.fetch("family-names") } }
+}
+actual = { "title" => site.fetch("title", front_matter["title"]), "issued" => site["issued"].to_s, "doi" => site["doi"], "author" => site["author"] }
+different = expected.keys.reject { |key| expected[key] == actual[key] }
+abort "The citation in index.md differs from CITATION.cff: #{different.join(', ')}" unless different.empty?
