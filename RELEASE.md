@@ -67,7 +67,7 @@ años completos de cobertura; el conjunto no ofrece seguimiento en tiempo
 real. Los puntos del mapa representan capitales municipales de referencia,
 no el origen exacto ni el perímetro de los incendios.
 
-Origen de los datos: MITECO. Recopilación y adaptación: Diego Hernangómez.
+Origen de los datos: MITECO. Recopilación y adaptación: dieghernan.
 La reutilización de los datos sigue el aviso legal del MITECO; el código y
 la documentación se distribuyen bajo MIT. El proyecto es independiente y
 no implica respaldo del Ministerio.

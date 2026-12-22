@@ -79,7 +79,7 @@ footer:
       url: https://bsky.app/profile/dieghernan.bsky.social
 
 google_fonts:
-  - url: https://fonts.googleapis.com/css2?family=Fira+Code&family=Fira+Sans&display=swap
+  - url: https://fonts.googleapis.com/css2?family=Fira+Code&family=Fira+Sans:wght@400;700&display=swap
 
 # =============================================================================
 # 3. Advanced settings
