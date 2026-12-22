@@ -25,6 +25,8 @@ citation: # Matches CITATION.cff: scripts/citation.rb --check compares them.
   title: Grandes incendios forestales en España
   container-title: Zenodo
   issued: 2026
+  version: 2.0.0
+  genre: Data set
   doi: 10.5281/zenodo.23932940
   author:
     - given: Diego
