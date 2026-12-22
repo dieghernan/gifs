@@ -34,8 +34,8 @@ author:
       icon: bi bi-stack-overflow
       label: Stack Overflow
     - url: https://orcid.org/0000-0001-8457-4658
-      icon: fa-brands fa-orcid
-      label: ORCID
+      icon: icon-orcid
+      label: ORCID (sin autenticar)
 
 chulapa-skin:
   skin              :     deeply
@@ -107,7 +107,6 @@ publisher:
   image: https://dieghernan.github.io/assets/img/site/avatar.png
 
 # Icons. Font Awesome Free provides the ORCID icon, missing from Bootstrap Icons.
-fa_version          :     7
 
 # Pages.
 defaults:
