@@ -11,3 +11,7 @@ scripts/__pycache__/
 tests/__pycache__/
 gifs-miteco-audit/
 Gemfile.lock
+
+# Intermediate maps that incendios.R writes before gif_spain.png.
+/main.png
+/main_inset1.png
