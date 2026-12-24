@@ -43,8 +43,7 @@ the part and fire Datasets in `hasPart`. The historical `catalog.json` filename
 is retained for URL compatibility; no DataCatalog object is emitted.
 Standalone Croissant descriptors are served at
 `/croissant/parts.json` and `/croissant/fires.json`. The global
-`/croissant.json` is retained for compatibility. The older
-`release.html` and `distribution.html` partials are not used by that descriptor.
+`/croissant.json` is retained for compatibility.
 The distribution shares the dataset's modification date. Review it when the
 CSV changes; do not use the website build date.
 

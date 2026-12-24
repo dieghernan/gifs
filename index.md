@@ -50,7 +50,7 @@ registros sin correspondencia conservan su informe o avance de origen.
 Las exportaciones no prueban cobertura anual completa. En 2023 no hay
 registros de siete provincias. No es un servicio de seguimiento en tiempo real.
 
-[![Mapa de incendios con coordenadas EGIF cuando están disponibles y ubicaciones municipales de respaldo. El tamaño representa la superficie forestal quemada.](gif_spain.png)](gif_spain.png){: data-photoswipe="image"}
+[![Mapa de incendios con coordenadas EGIF cuando están disponibles y ubicaciones municipales de respaldo. El tamaño representa la superficie forestal quemada.](gif_spain-small.webp)](gif_spain.png){: data-photoswipe="image"}
 
 {% include custom/download_card.html %}
 

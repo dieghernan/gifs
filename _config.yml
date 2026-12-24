@@ -39,9 +39,6 @@ author:
 
 chulapa-skin:
   skin              :     deeply
-  autothemer        :
-  highlight         :
-  use-dual-mode     :
   vars:
     body-font-family:     Fira Sans
     heading-font-family:  Fira Sans

@@ -432,6 +432,16 @@ if (nzchar(optipng)) {
   )
 }
 
+# Copia ligera para la portada, que abre el PNG original en el visor.
+gif_small <- magick::image_read("gif_spain.png")
+gif_small <- magick::image_resize(gif_small, "1400x1400")
+magick::image_write(
+  gif_small,
+  "gif_spain-small.webp",
+  format = "webp",
+  quality = 82
+)
+
 # 6. Utilities ----
 
 # Escribe info de sesión
