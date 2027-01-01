@@ -7,10 +7,32 @@ import unittest
 from decimal import Decimal
 from pathlib import Path
 
+from bs4 import BeautifulSoup
+
 ROOT = Path(__file__).resolve().parents[1]
 
 
 class DatasetTests(unittest.TestCase):
+    def test_downloads_match_the_six_public_files(self):
+        site = ROOT / "_site"
+        page = BeautifulSoup((site / "index.html").read_bytes(), "html.parser")
+        links = page.select("a[download]")
+        expected = {
+            f"rdata/{stem}.{ext}"
+            for stem in ("egif_parts", "gif_d2010")
+            for ext in ("csv", "json", "geojson")
+        }
+        files = (site / "rdata").rglob("*")
+        self.assertEqual({p.relative_to(site).as_posix() for p in files if p.is_file()}, expected)
+        self.assertCountEqual([a["href"] for a in links], [f"/gifs/{path}" for path in expected])
+        for link in links:
+            path = link["href"].removeprefix("/gifs/")
+            with self.subTest(path=path):
+                self.assertEqual((site / path).read_bytes(), (ROOT / path).read_bytes())
+                self.assertIn(link.get_text(strip=True), link["aria-label"])
+                title = "Partes EGIF" if path.startswith("rdata/egif_parts.") else "Incendios"
+                self.assertIn(title, link["aria-label"])
+
     def test_reconciled_view_preserves_legacy_records_and_source_priority(self):
         with (ROOT / "rdata/gif_d2010.csv").open(encoding="utf-8", newline="") as stream:
             records = list(csv.DictReader(stream))

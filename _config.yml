@@ -120,6 +120,13 @@ plugins:
 
 include:
   - _pages
+  # Serve only the six public downloads from the same origin as the page.
+  - rdata/egif_parts.csv
+  - rdata/egif_parts.json
+  - rdata/egif_parts.geojson
+  - rdata/gif_d2010.csv
+  - rdata/gif_d2010.json
+  - rdata/gif_d2010.geojson
 
 # Jekyll already leaves out the Gemfile, its lockfile, vendor/bundle and dotfiles.
 exclude:
