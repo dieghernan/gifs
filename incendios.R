@@ -432,7 +432,7 @@ if (nzchar(optipng)) {
   )
 }
 
-# Copia ligera para la portada, que abre el PNG original en el visor.
+# Copias WebP para la portada, que abre el PNG original en el visor.
 gif_small <- magick::image_read("gif_spain.png")
 gif_small <- magick::image_resize(gif_small, "1400x1400")
 magick::image_write(
@@ -441,6 +441,14 @@ magick::image_write(
   format = "webp",
   quality = 82
 )
+for (width in c(480L, 800L, 1100L)) {
+  magick::image_write(
+    magick::image_resize(gif_small, paste0(width, "x", width)),
+    sprintf("gif_spain-%dw.webp", width),
+    format = "webp",
+    quality = 82
+  )
+}
 
 # 6. Utilities ----
 

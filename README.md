@@ -106,5 +106,4 @@ versión correspondiente.
 
 ## Referencias
 
-Royé, Dominic. 2021. “Firefly Cartography.” June 1.
-[https://dominicroye.github.io/blog/firefly-maps/](https://dominicroye.github.io/blog/firefly-maps/).
+Royé, Dominic. 2021. [“Firefly Cartography.”](https://dominicroye.github.io/blog/firefly-maps/) June 1.
