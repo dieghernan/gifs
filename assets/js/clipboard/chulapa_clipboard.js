@@ -85,10 +85,12 @@ for (const pre of document.querySelectorAll("main pre")) {
   pre.prepend(button);
   // A line wider than the block scrolls inside the code, so keyboard users
   // can reach it while it overflows.
-  new ResizeObserver(() => {
-    if (code.scrollWidth > code.clientWidth) code.tabIndex = 0;
-    else code.removeAttribute("tabindex");
-  }).observe(code);
+  if (!code.hasAttribute("tabindex")) {
+    new ResizeObserver(() => {
+      if (code.scrollWidth > code.clientWidth) code.tabIndex = 0;
+      else code.removeAttribute("tabindex");
+    }).observe(code);
+  }
 
   // Rouge's line numbers sit in their own cells. Copy only the code.
   bindCopy(button, () => (code.querySelector(".rouge-code, td.code") ?? code).textContent, "left");
