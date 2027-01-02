@@ -21,6 +21,15 @@ status.className = "visually-hidden";
 status.setAttribute("aria-live", "polite");
 document.body.append(status);
 
+// One live region serves every button, so a later copy owns the timer that
+// clears the message, the icon and the tooltip.
+let hideFeedback = 0;
+let activeCopy = null;
+const resetCopy = (copy) => {
+  copy?.tooltip?.hide();
+  showIcon(copy?.icon, "bi-copy");
+};
+
 // The script tag carries the messages in the page's language.
 const text = document.querySelector("script[data-chulapa-clipboard]")?.dataset ?? {};
 const messages = {
@@ -29,13 +38,14 @@ const messages = {
 };
 
 function bindCopy(button, readText, placement) {
-  let tooltip = null;
+  const copy = { tooltip: null, icon: button.querySelector(".bi-copy") };
   tooltipReady.then((Tooltip) => {
-    if (Tooltip) tooltip = new Tooltip(button, { trigger: "manual", placement, title: "" });
+    // Touch screens never show the tooltip, so they do not create one.
+    if (Tooltip && canHover.matches) {
+      copy.tooltip = new Tooltip(button, { trigger: "manual", placement, title: "" });
+    }
   });
   const isExplicit = button.hasAttribute("data-chulapa-copy");
-  const icon = button.querySelector(".bi-copy");
-  let hide;
   button.addEventListener("click", async () => {
     let result = "done";
     try {
@@ -43,17 +53,19 @@ function bindCopy(button, readText, placement) {
     } catch {
       result = "failed";
     }
+    if (activeCopy && activeCopy !== copy) resetCopy(activeCopy);
     status.textContent = isExplicit ? messages[result].tip : messages[result].spoken;
-    showIcon(icon, result === "done" ? "bi-check-lg" : "bi-x-lg");
-    clearTimeout(hide);
-    if (tooltip && canHover.matches) {
-      tooltip.setContent({ ".tooltip-inner": messages[result].tip });
-      tooltip.show();
+    showIcon(copy.icon, result === "done" ? "bi-check-lg" : "bi-x-lg");
+    clearTimeout(hideFeedback);
+    if (copy.tooltip) {
+      copy.tooltip.setContent({ ".tooltip-inner": messages[result].tip });
+      copy.tooltip.show();
     }
-    hide = setTimeout(() => {
-      tooltip?.hide();
-      showIcon(icon, "bi-copy");
+    activeCopy = copy;
+    hideFeedback = setTimeout(() => {
+      resetCopy(copy);
       status.textContent = "";
+      activeCopy = null;
     }, 2000);
   });
 }
